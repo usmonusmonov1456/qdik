@@ -1,0 +1,131 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+nav img{
+    width: 100px;
+    height:70px;
+}
+nav{
+    width: 100%;
+    height: 80px;
+    background-color: black;
+    padding-top: 10px;
+    display: flex;
+    color: white;
+    align-items: center;
+    
+}
+ul{
+    list-style: none;
+    gap: 30px;
+    display: flex;
+    padding-left: 50px;
+}
+.card1{
+    width: 100px;
+    color: white;
+    margin-left: 600px;
+    width: 150px;
+    height: 50px;
+    border: 1px solid white;
+    padding-top: 15px;
+    padding-left: 40px;
+}
+i{
+    margin-left: 10px;
+}
+.container{
+    width: 100%;
+    height: 80vh;
+    /* background-color: ; */
+    background: url(https://images.puma.net/images/fn/%7Eregional%7ETUR%7Eothers%7EKOP%7ESS25%7Ecampaigns%7Ess25_deal_final50_2000x694_banner_desktop.jpg/fmt/jpg) no-repeat center/cover;
+}
+.card2{
+padding-left: 70%;
+padding-top: 15%;
+color: white;
+font-size: 30px;
+}
+.card2 button{
+    width: 170px;
+    height: 40px;
+}
+.container2{
+    width: 100%;
+    height: 80vh;
+    background: url(https://tr.puma.com/media/contentmanager/content/GSK_desktop_2000x694.jpg) no-repeat center/cover;
+}
+.card3{
+    /* margin: auto; */
+    padding-left: 45%;
+    color: white;
+    padding-top: 18%;
+}
+.card4{
+      padding-left: 40%;
+    color: white;
+    padding-top: 18%;
+}
+.container3 {
+    width: 100%;
+    height: 80vh;
+    background: url(https://images.puma.net/images/fn/%7Eregional%7ETUR%7Eothers%7EKOP%7ESS25%7ESS25_PUMA_Summer_Banner.jpg/fmt/jpg) no-repeat center/cover;
+}
+.card4 button{
+     width: 170px;
+    height: 40px;
+    margin-left: 10px;
+}
+.container4{
+    width: 100%;
+    height: 80vh;
+    background: url(https://images.puma.net/images/fn/%7Eregional%7ETUR%7Eothers%7EKOP%7EAW25%7EAugust+HomePage%7E25AW_Ecom_SP_Mostro_Jul_Homepage_Full-Bleed-Hero_Large-Desk_2000x694px_Model_Pink.jpg/fmt/jpg) no-repeat center/cover;
+}
+.card5{
+    color: white;
+padding-top: 10%;
+padding-left: 5%;
+}
+.card5 button{
+     width: 170px;
+    height: 40px;
+}
+.container5{
+       width: 100%;
+    height: 80vh;
+    color: white;
+    background: url(https://images.puma.net/images/fn/%7Eregional%7ETUR%7Eothers%7EKOP%7EAW25%7EAugust+HomePage%7E25AW_Ecom_BB_Harry-Potter_Homepage_Full-Bleed-Hero_Large-Desk_2000x694px_2.jpg/fmt/jpg) no-repeat center/cover;
+}
+.card6{
+    font-size: 30px;
+    padding-top: 10%;
+    padding-left: 5%;
+}
+.card6 button{
+     width: 170px;
+    height: 40px;
+}
+
+.container6 img{
+
+    width: 450px;
+    height: 450px;
+    margin-top: 100px;
+    margin-left: 50px;
+    
+}
+.container6{
+    display: flex;
+    /* padding-left: 100px; */
+}
+.container7{
+    padding-top: 50px;
+    display: flex;
+}
+.container7 img{
+    width: 220px;
+    height: 220px;
+}
